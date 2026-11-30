@@ -1,0 +1,18 @@
+# Se reconstruyen dentro de la imagen
+**/node_modules
+backend/vendor
+backend/public/app
+backend/public/imagenes/gestionadas
+
+# Secretos: las variables van en Railway, nunca en la imagen
+**/.env
+**/.env.*
+!**/.env.example
+
+# No hacen falta para ejecutar el demo
+.git
+.github
+**/*.log
+db
+docs
+scripts
